@@ -3,6 +3,7 @@ title: "Event 3"
 date: 2026-11-21
 weight: 1
 chapter: false
+pre: " <b> 4.3. </b> "
 ---
 
 # AWS Student Community Day Vietnam 2026: Kết nối sinh viên với Cloud và AI
